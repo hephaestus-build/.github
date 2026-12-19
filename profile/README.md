@@ -7,7 +7,7 @@
 </h1>
 
 <p align="center">
-  <strong>Learn from the work you're already doing.</strong>
+  <strong>Get better at the work you already do.</strong>
 </p>
 
 <p align="center">
@@ -21,12 +21,15 @@
 
 ## About
 
-Hephaestus is an open-source AI mentor for software teams. It reads the work developers
-already do in **GitHub, GitLab, Slack and Outline** against the engineering practices their
-project cares about — a curated set of practices ships with it — and delivers feedback on the
-work itself, on the developer's own practice pages, or in conversation. Every piece of
-feedback names the practice it came from and points back to the work it saw, and developers
-can ask why, push back, or talk through the next step.
+Hephaestus is an open-source AI mentor for learning through real project work. It gives
+evidence-backed feedback on pull requests and issues in **GitHub and GitLab**, based on the
+practices a team chooses. It can also use selected **Outline** collections, and messages in
+**Slack** channels where it announced monitoring. Feedback can appear on the work itself, on
+your Practice profile, or in a conversation. You can ask why, disagree, or talk through the
+next step.
+
+The [Foundations](https://github.com/hephaestus-build/Hephaestus/blob/main/FOUNDATIONS.md)
+state the purpose of Hephaestus and the principles behind it.
 
 Feedback on how you work is a mentor's job, and there is never enough of that attention to go
 round. Hephaestus carries the routine part so that everyone gets some — the harder judgement
@@ -48,9 +51,9 @@ guidelines, and technical references.
 
 ## Running it yourself
 
-Hephaestus ships as Docker images with a Compose-based install. Start with the
-[administrator documentation](https://docs.hephaestus.build/admin/) for prerequisites,
-configuration, and the upgrade policy.
+Hephaestus installs with a signed Helm chart, on one Linux host or on a Kubernetes cluster.
+[First steps](https://docs.hephaestus.build/admin/first-steps) links each install path and
+leads to a first practice review.
 
 ## Resources
 
